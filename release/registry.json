@@ -18,6 +18,15 @@
       "commit_message": "v2 bo sung luat priority P1-P3, luat escalate va vi du giam temperature xuong 0.1",
       "created_at": "2026-12-12T08:58:27+00:00",
       "langfuse_version": 2
+    },
+    {
+      "version": 3,
+      "digest": "sha256:c133f1dba31de30f",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Đồng bộ naming camelCase theo Order API v2",
+      "created_at": "2026-12-12T08:59:37+00:00",
+      "langfuse_version": 3
     }
   ],
   "labels": {
@@ -37,6 +46,20 @@
       "to": 2,
       "at": "2026-12-12T08:58:33+00:00",
       "reason": "promoted (rel-61278438cf)"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T08:59:42+00:00",
+      "reason": "override emergency-promotion-v1: Sales yeu cau phat hanh khan trong dem du gate FAIL (INC-2601)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T08:59:48+00:00",
+      "reason": "rollback: Tool lookup_order loi 100% do doi tham so order_id thanh orderId gay tut priority va tang p95 latency (INC-2601)"
     }
   ]
 }
